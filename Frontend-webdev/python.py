@@ -147,4 +147,3 @@ elif bmi >= 25 and bmi <= 29.9:
     print(f"Your BMI is: {bmi} \n Category: Overweight")
 else:
     print(f"Your BMI is: {bmi} \n Category: Obese")
-
